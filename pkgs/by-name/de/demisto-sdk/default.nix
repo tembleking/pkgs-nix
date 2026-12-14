@@ -6,7 +6,7 @@
 }:
 python3Packages.buildPythonApplication rec {
   pname = "demisto-sdk";
-  version = "1.39.16";
+  version = "1.39.17";
   format = "wheel";
 
   src = fetchPypi {
@@ -15,7 +15,7 @@ python3Packages.buildPythonApplication rec {
     format = "wheel";
     dist = "py3";
     python = "py3";
-    hash = "sha256-pX2mpU29NlgHpvZoZF+4Qv64I9KUilduXZwblw9EBbo=";
+    hash = "sha256-MwpUdD3gO1wAX5HegAJ+ghUF6huuxhSMDKFloEuGQvE=";
   };
 
   pythonRelaxDeps = true;
