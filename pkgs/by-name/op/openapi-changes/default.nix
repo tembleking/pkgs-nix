@@ -6,13 +6,13 @@
 }:
 buildGoModule (finalAttrs: {
   pname = "openapi-changes";
-  version = "0.4.4";
+  version = "0.5.0";
 
   src = fetchFromGitHub {
     owner = "pb33f";
     repo = "openapi-changes";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-HZ62oauSW5BRb8FYOX8F4LiKPl6XELqAabZLlc+YvbA=";
+    hash = "sha256-TmLpxwIM6Ym8OXAmfxfycNxEw7YBeMfcUlxk1P7SGk8=";
   };
 
   vendorHash = "sha256-m+0/R7uvvHyKfzCOVa8I7LUPY2C6V8DDwVZ89EYGQG4=";
